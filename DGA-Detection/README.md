@@ -129,3 +129,7 @@ The evaluation compares models trained using handcrafted lexical features agains
 - Performance may vary across datasets, DGA families and previously unseen domain-generation techniques.
 - The initial benchmark results should not be assumed to generalise to all real-world DNS environments.
 - The application does not independently establish whether a domain is actively involved in malicious communication.
+
+## Contributors
+- **Contributor 2** – [GitHub](https://github.com/username)
+- **Contributor 3** – [GitHub](https://github.com/username)
