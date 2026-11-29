@@ -192,8 +192,6 @@ such as:
 
 ## Detection Analytics Dashboard
 
-<img width="1913" height="889" alt="dashboard" src="https://github.com/user-attachments/assets/0a3b4da0-fa7e-4db9-a093-609bb9a01350" />
-
 The dashboard provides interactive behavioral traffic analytics for
 anomaly-oriented monitoring.
 
@@ -213,8 +211,6 @@ investigating anomalous network behavior.
 # Suspicious Flow Analysis
 
 ## Top Suspicious Flows
-
-<img width="1863" height="351" alt="suspicious" src="https://github.com/user-attachments/assets/b178f9fc-b5e3-4e39-a845-bc9080fddaa5" />
 
 The suspicious-flow analysis module surfaces statistically anomalous
 network flows using behavioral traffic indicators such as:
