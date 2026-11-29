@@ -131,5 +131,6 @@ The evaluation compares models trained using handcrafted lexical features agains
 - The application does not independently establish whether a domain is actively involved in malicious communication.
 
 ## Contributors
-- **Contributor 2** – [GitHub](https://github.com/username)
-- **Contributor 3** – [GitHub](https://github.com/username)
+- [joshua-byte](https://github.com/joshua-byte)
+- [Freya135](https://github.com/Freya135)
+- [anusree-krishnan](https://github.com/anusree-krishnan)
