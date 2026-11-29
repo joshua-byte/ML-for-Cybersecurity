@@ -1,4 +1,4 @@
-# DGA Domain Detection Using Machine Learning
+# DGA Detection Using Machine Learning
 
 ## Overview
 
