@@ -245,17 +245,17 @@ The evaluation compares models trained using handcrafted lexical features agains
 ### 1. Detection Dashboard – Overview
 The dashboard provides an overview of the domain classification results, including the total number of domains analysed, potential DGA detections, likely benign domains and the distribution of predicted probabilities.
 
-<img width="1920" height="1080" alt="Screenshot (390)" src="https://github.com/user-attachments/assets/b34a1cc7-9a3f-4ba1-b268-0a60b907a28e" />
+<img width="1920" height="995" alt="Screenshot (390)" src="https://github.com/user-attachments/assets/80705832-4dc9-4c0d-ac3f-c0cb34c90b0c" />
 
 ### 2. Detection Results Explorer
 The results explorer allows users to search domains, filter predictions, sort results by DGA probability and inspect individual classification results.
 
-<img width="1920" height="1080" alt="Screenshot (391)" src="https://github.com/user-attachments/assets/385bd024-ab11-4bda-9196-b17866704cec" />
+<img width="1920" height="997" alt="Screenshot (391)" src="https://github.com/user-attachments/assets/f1edfa6d-3e4c-451e-a5ff-6ef45e907400" />
 
 ### 3. Downloadable Analysis Report
 The application generates a standalone HTML analysis report containing classification statistics, prediction distributions and probability metrics for the analysed dataset.
 
-<img width="1920" height="1080" alt="Screenshot (392)" src="https://github.com/user-attachments/assets/a000291a-424f-426b-947f-bf39d5dd14e7" />
+<img width="1893" height="1000" alt="Screenshot (392)" src="https://github.com/user-attachments/assets/0e0276a4-fa3d-49c5-85a9-d2844c223933" />
 
 ## Limitations
 
